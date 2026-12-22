@@ -3,108 +3,461 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f8fa">
-  <meta name="description" content="Sai Hitesh Bommagani builds practical AI systems, from grounded RAG and lead attribution to healthcare tools. Explore his work, story, and engineering approach.">
-  <title>Sai Hitesh Bommagani | AI Engineer</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="preload" href="assets/fonts/general-sans-medium.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=4">
-  <script>(function(){var d=document.documentElement,t;d.classList.add('js');try{t=localStorage.getItem('theme')}catch(e){}if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.theme=t;document.querySelector('meta[name="theme-color"]').content=t==='dark'?'#0e1014':'#f7f8fa';setTimeout(function(){if(!d.classList.contains('motion-ready'))d.classList.remove('js')},3000)})()</script>
-  <script type="module" src="app.js?v=4"></script>
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="A personal documentary by Sai Hitesh Bommagani. From table tennis in India to Hack Arizona and the AI systems I build in Tucson.">
+  <title>Still in Play — Sai Hitesh Bommagani</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/story/cover.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>
+    .globe canvas {display:none}
+    .masthead {background:#071629}
+    @media(max-width:760px) {
+      .masthead .brand span {display:none}
+      .masthead nav > a {display:block}
+    }
+  </style></noscript>
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <a class="wordmark" href="#home" aria-label="Sai Hitesh, home">sai hitesh<span class="wordmark-dot">.</span></a>
-    <nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#story">My story</a><a href="#about">About</a></nav>
-    <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Dark theme" data-magnetic hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><mask id="theme-moon"><rect width="24" height="24" fill="#fff"/><circle class="theme-cut" cx="22" cy="2" r="7" fill="#000"/></mask><circle class="theme-core" cx="12" cy="12" r="5.2" mask="url(#theme-moon)"/><path class="theme-rays" d="M12 2.6v1.9M12 19.5v1.9M2.6 12h1.9M19.5 12h1.9M5.35 5.35l1.35 1.35M17.3 17.3l1.35 1.35M5.35 18.65l1.35-1.35M17.3 6.7l1.35-1.35"/></svg></button>
-      <a class="header-contact" href="#contact" aria-label="Let’s talk" data-magnetic>Let’s talk <span aria-hidden="true">↗</span></a>
-    </div>
+  <a class="skip" href="#main">Skip to story</a>
+  <a class="skip" href="#work">Skip to work</a>
+  <header class="masthead">
+    <a class="brand" href="#home" aria-label="Sai Hitesh Bommagani, home">
+      <svg aria-hidden="true" viewBox="0 0 75 38" width="65" height="33">
+        <path fill="currentColor" d="M36 2H15Q8 2 6 9L4 16Q2 22 10 22H22L20 28H2L0 36H21Q28 36 30 29L32 21Q34 15 26 15H14L16 10H34ZM40 2H50L47 15H56L59 2H69L60 36H50L54 23H45L41 36H31Z"/>
+        <circle fill="#ffd35a" cx="69" cy="32" r="4.5"/>
+      </svg>
+      <span>Sai Hitesh Bommagani</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#chapter-community">Hack Arizona</a>
+      <a href="case-studies.html">Work experience</a>
+      <a href="assets/sai-hitesh-resume.pdf" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a>
+      <a href="#contact">Contact</a>
+      <button class="menu-trigger" aria-haspopup="dialog" aria-controls="chapters" hidden>Chapters <span class="hamburger"></span></button>
+    </nav>
+    <div class="progress" aria-hidden="true"></div>
   </header>
-  <main id="main">
-    <section class="hero-scroll" id="home" aria-labelledby="hero-title">
-      <div class="hero-sticky">
-        <div class="hero-copy">
-          <p class="intro-name">Hi, I’m Sai Hitesh Bommagani.</p>
-          <h1 id="hero-title"><span class="line"><span>Ideas into</span></span><span class="line"><span>working systems.</span></span></h1>
-          <p class="hero-description">I build grounded AI systems for education, healthcare, and client workflows.</p>
-          <div class="hero-actions"><a class="primary-link" href="#work" data-magnetic>Explore my work <span aria-hidden="true">↘</span></a><a class="resume-link" href="assets/sai-hitesh-resume.pdf" download>Download résumé <span aria-hidden="true">↓</span></a></div>
-        </div>
-        <div class="sculpture-wrap" aria-label="An abstract chrome knot. Scrolling turns it, and it can be dragged to spin." role="img" data-cursor="Drag" data-cursor-style="lens">
-          <img class="sculpture-fallback" src="assets/sculpture-fallback.svg" alt="" aria-hidden="true"><canvas class="sculpture" aria-hidden="true"></canvas><div class="sculpture-shadow" aria-hidden="true"></div>
-        </div>
-        <div class="hero-bottom"><p class="availability">Seeking full-time AI engineering roles</p><button class="motion-toggle" type="button" aria-pressed="false" data-magnetic hidden><span class="motion-icon" aria-hidden="true">Ⅱ</span><span class="motion-label">Pause motion</span></button></div>
-        <div class="hero-progress" aria-hidden="true"><span></span></div>
-      </div>
-    </section>
-    <section class="work-section section-shell" id="work" aria-labelledby="work-title">
-      <div class="section-heading" data-reveal="children"><p class="section-name">Selected work</p><h2 id="work-title">AI systems I’ve built.</h2><p class="section-intro">The problem, my contribution, and what changed.</p></div>
-      <nav class="work-index" aria-label="Browse selected work" data-reveal><a href="#project-mcgraw">McGraw Hill <span>RAG &amp; evaluation</span></a><a href="#project-brainbridge">Brain Bridge Labs <span>Forward deployed AI</span></a><a href="#public-projects">Public projects <span>Code you can explore ↗</span></a></nav>
-      <article class="featured-project" id="project-mcgraw" data-reveal="children">
-        <div class="project-copy"><p class="project-company">McGraw Hill</p><h3>Textbook-grounded<br>lesson generation.</h3><p class="project-role">AI/ML Engineer, Contract · May to August 2026</p><p class="project-summary">I built a RAG engine that turns one learning objective into a citable outline, teaching script, slides, and assessments.</p><dl class="project-facts"><div><dt>My contribution</dt><dd>Retrieval, prompt chaining, LLM-as-judge evaluation, and the React delivery interface.</dd></div><div><dt>Result</dt><dd>Lecture preparation went from hours to minutes. Delivered a production-ready proof of concept.</dd></div></dl><p class="tech-line">Python · FastAPI · pgvector · Claude · Voyage · React</p><a class="case-trigger" href="case-studies.html#mcgraw" data-cursor="Read" data-case="mcgraw">View case study <span aria-hidden="true">↗</span></a></div>
-        <div class="workflow workflow-education" aria-label="McGraw Hill system walkthrough" data-tilt>
-          <div class="workflow-top"><span>How the system works</span><button class="workflow-replay" type="button" data-magnetic>Replay flow <span aria-hidden="true">↻</span></button></div>
-          <div class="workflow-metric"><strong>Hours to minutes.</strong><span>From objective to teaching material</span></div>
-          <div class="flow-steps"><div class="workflow-line" aria-hidden="true"><span class="flow-fill"></span><span class="flow-packet"></span></div><button class="flow-step is-active" type="button" disabled aria-pressed="true" data-step-description="Source material is grounded in the textbook, starting with the instructor’s learning objective."><span class="step-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path pathLength="1" d="M12 7.2C10.3 5.7 7.6 5 4 5.3v12.2c3.6-.3 6.3.4 8 1.9 1.7-1.5 4.4-2.2 8-1.9V5.3c-3.6-.3-6.3.4-8 1.9z"/><path pathLength="1" d="M12 7.2v12.2"/></svg></span><span>Textbook</span></button><button class="flow-step" type="button" disabled aria-pressed="false" data-step-description="Voyage embeddings and pgvector retrieve passages relevant to the learning objective."><span class="step-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path pathLength="1" d="M10.5 4.5a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/><path pathLength="1" d="M15 15l4.5 4.5"/></svg></span><span>Retrieve</span></button><button class="flow-step" type="button" disabled aria-pressed="false" data-step-description="Progressive QA gates and LLM-as-judge evaluation check scope, with bounded auto-refinement."><span class="step-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path pathLength="1" d="M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z"/><path pathLength="1" d="M8.3 12.3l2.5 2.5 5-5.3"/></svg></span><span>Evaluate</span></button><button class="flow-step" type="button" disabled aria-pressed="false" data-step-description="The output is a citable lesson kit: outline, teaching script, slides, and assessments."><span class="step-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path pathLength="1" d="M12 4 3.5 8.5 12 13l8.5-4.5z"/><path pathLength="1" d="M3.5 12.2 12 16.7l8.5-4.5"/><path pathLength="1" d="M3.5 15.9 12 20.4l8.5-4.5"/></svg></span><span>Lesson kit</span></button></div>
-          <p class="workflow-description" role="status">Select a step to explore the retrieval and evaluation workflow.</p><div class="workflow-footer"><span>Retrieval → generation → evaluation</span><span>Architecture walkthrough</span></div>
-        </div>
-      </article>
-      <article class="featured-project" id="project-brainbridge" data-reveal="children">
-        <div class="project-copy"><p class="project-company">Brain Bridge Labs</p><h3>Lead attribution<br>that reaches the CRM.</h3><p class="project-role">Forward Deployed AI Engineer Intern · May to August 2026</p><p class="project-summary">I shipped a serverless pipeline that turns form submissions and chatbot conversations into attributed CRM records.</p><dl class="project-facts"><div><dt>My contribution</dt><dd>Project scoping, AWS infrastructure, CRM integration, and attribution debugging.</dd></div><div><dt>Result</dt><dd>Restored attribution across 35+ campaigns, backed by 27 unit tests and 10 end-to-end tests.</dd></div></dl><p class="tech-line">Python · AWS Lambda · API Gateway · AWS CDK · Playwright</p><a class="case-trigger" href="case-studies.html#brainbridge" data-cursor="Read" data-case="brainbridge">View case study <span aria-hidden="true">↗</span></a></div>
-        <div class="workflow workflow-attribution" aria-label="Brain Bridge Labs system walkthrough" data-tilt>
-          <div class="workflow-top"><span>How the system works</span><button class="workflow-replay" type="button" data-magnetic>Replay flow <span aria-hidden="true">↻</span></button></div>
-          <div class="workflow-metric"><strong>35+ campaigns.</strong><span>Marketing attribution restored</span></div>
-          <div class="flow-steps"><div class="workflow-line" aria-hidden="true"><span class="flow-fill"></span><span class="flow-packet"></span></div><button class="flow-step is-active" type="button" disabled aria-pressed="true" data-step-description="A visitor enters the website, preserving the source context needed for marketing attribution."><span class="step-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path pathLength="1" d="M5.5 4.5h13a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2z"/><path pathLength="1" d="M3.5 9h17"/></svg></span><span>Website</span></button><button class="flow-step" type="button" disabled aria-pressed="false" data-step-description="Both form submissions and conversations with the embedded AI chatbot enter the same lead pipeline."><span class="step-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path pathLength="1" d="M5.5 5h13a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H11l-4.5 3.5V17h-1a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path pathLength="1" d="M8 9.5h8"/><path pathLength="1" d="M8 12.5h5"/></svg></span><span>Form or chat</span></button><button class="flow-step" type="button" disabled aria-pressed="false" data-step-description="The serverless Python pipeline validates and maps lead data, preserving the correct campaign source."><span class="step-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path pathLength="1" d="M3.5 6.5H8c1.6 0 2.6.7 3.4 2L13 12h7.5"/><path pathLength="1" d="M3.5 17.5H8c1.6 0 2.6-.7 3.4-2L13 12"/><path pathLength="1" d="M17.5 9l3 3-3 3"/></svg></span><span>Attribution</span></button><button class="flow-step" type="button" disabled aria-pressed="false" data-step-description="A structured lead record reaches the CRM with campaign attribution, rather than the silent fallback source."><span class="step-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path pathLength="1" d="M5 6.5c0-1.4 3.1-2.5 7-2.5s7 1.1 7 2.5-3.1 2.5-7 2.5-7-1.1-7-2.5z"/><path pathLength="1" d="M5 6.5v11c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-11"/><path pathLength="1" d="M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></svg></span><span>CRM record</span></button></div>
-          <p class="workflow-description" role="status">Select a step to follow a lead from the website into the CRM.</p><div class="workflow-footer"><span>~$2K/year modeled sales pipeline</span><span>Architecture walkthrough</span></div>
-        </div>
-      </article>
-      <div class="supporting-work">
-        <article class="supporting-project" id="project-mypeps" data-reveal><p class="project-company">MyPeps</p><h3>Lab reports into<br>provider-reviewed insights.</h3><p class="project-role">AI Engineer · February to May 2026</p><p>Built structured extraction from PDF and image-based lab reports, with reference-range validation, diagnostic guardrails, and audit logging.</p><div class="supporting-result">Human-in-the-loop: a licensed provider reviews each analysis.</div><p class="tech-line">Python · Claude API · PyMuPDF</p><a class="case-trigger" href="case-studies.html#healthcare" data-cursor="Read" data-case="healthcare">View healthcare case study <span aria-hidden="true">↗</span></a></article>
-        <article class="supporting-project" id="project-vantage" data-reveal><p class="project-company">Vantage West · CUCAN</p><h3>Confidential peer support<br>for credit unions.</h3><p class="project-role">Full-Stack Developer, Contract · May to August 2026</p><p>Built anonymous help requests, PII detection, and identity disclosure only after two-party consent. Verified with 175+ automated tests.</p><div class="supporting-result">Member verification against the NCUA roster of 4,200+ institutions.</div><p class="tech-line">FastAPI · SQLModel · PostgreSQL · Tailwind</p><a class="case-trigger" href="case-studies.html#vantage" data-cursor="Read" data-case="vantage">View case study <span aria-hidden="true">↗</span></a></article>
-      </div>
-    </section>
-    <section class="public-section section-shell" id="public-projects" aria-labelledby="public-title">
-      <div class="section-heading" data-reveal="children"><p class="section-name">Public projects</p><h2 id="public-title">Open the code.<br>Explore the work.</h2><p class="section-intro">Four projects from my portfolio, with direct links to the public repositories.</p></div>
-      <article class="public-feature" data-reveal="children"><div class="public-feature-copy"><span class="project-category">AI-assisted nutrition</span><h3>Calorie &amp;<br>Nutrition Tracker</h3><p>Log a meal from a photo or text description. Gemini estimates calories and macros, with a journal and daily targets to keep the results useful.</p><p class="tech-line">React · TypeScript · Gemini</p><div class="public-links"><a class="demo-link" data-magnetic href="https://github.com/saihitesh-14/Calorie-Nutrition-Tracker" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a><a href="https://github.com/saihitesh-14/Calorie-Nutrition-Tracker/blob/main/README.md" target="_blank" rel="noopener noreferrer">Read project details <span aria-hidden="true">↗</span></a></div></div><figure class="real-project-image" data-tilt><a href="assets/projects/nutriflow-dashboard.png" target="_blank" rel="noopener noreferrer" aria-label="View the full NutriFlow dashboard screenshot" data-cursor="Open"><img src="assets/projects/nutriflow-dashboard.png" width="1348" height="1481" alt="Actual NutriFlow dashboard showing calorie balance, macronutrient targets, a meal journal, and nutrition trends." loading="lazy"></a><figcaption>Actual dashboard from the project repository</figcaption></figure></article>
-      <div class="public-project-list">
-        <article class="public-project" data-reveal><div class="public-project-heading"><span class="project-category">Retrieval &amp; grounding</span><h3>Personal RAG</h3></div><div><p>A document pipeline covering PDF ingestion, chunking, embedding, retrieval, and grounded answers. Built to explore how retrieval quality affects source grounding.</p><p class="tech-line">Python · Gemini · ChromaDB</p></div><a class="repo-link" href="https://github.com/saihitesh-14/personal-rag" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></article>
-        <article class="public-project" data-reveal><div class="public-project-heading"><span class="project-category">Healthcare workflows</span><h3>Bridge-to-Care</h3></div><div><p>A mental wellness companion connecting daily check-ins to four-tier risk scoring, escalation logic, and clinician-ready PDF reports.</p><p class="tech-line">React · TypeScript · Gemini · Tailwind</p></div><a class="repo-link" href="https://github.com/saihitesh-14/Bridge-to-care" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></article>
-        <article class="public-project" data-reveal><div class="public-project-heading"><span class="project-category">Machine learning evaluation</span><h3>Cardiovascular<br>Risk Prediction</h3></div><div><p>A ten-year risk classification pipeline with class-imbalance handling. Improved sensitivity from under 30% to over 60%, with documented precision-recall tradeoffs.</p><p class="tech-line">Python · Pandas · Scikit-learn</p></div><a class="repo-link" href="https://github.com/saihitesh-14/cardiovascular-risk-prediction-ml" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></article>
-      </div>
-    </section>
-    <section class="story-section section-shell" id="story" aria-labelledby="story-title">
-      <div class="section-heading" data-reveal="children"><p class="section-name">My story</p><h2 id="story-title">My path so far.</h2><p class="section-intro">From bringing builders together to building systems for real workflows.</p></div>
-      <div class="timeline-track"><div class="timeline-line" aria-hidden="true"><span></span></div><div class="timeline-entries">
-        <article class="timeline-entry" id="chapter-community" data-chapter="community" data-reveal><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-date">August 2025 to present</p><h3>Hack Arizona</h3><p class="timeline-role">Lead Organizer</p><p>Lead a 15+ person team, bringing together 400+ participants and securing $5K in 2026 sponsorship.</p><a href="#community-work">Community &amp; leadership <span aria-hidden="true">↘</span></a></article>
-        <article class="timeline-entry" id="chapter-care" data-chapter="care" data-reveal><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-date">January to May 2026</p><h3>Healthcare &amp; ML</h3><p class="timeline-role">MyPeps · Bridge-to-Care · Risk modeling</p><p>Worked on lab-report extraction, patient check-in workflows, and evaluation of an imbalanced risk model.</p><a href="#project-mypeps">Explore healthcare work <span aria-hidden="true">↗</span></a></article>
-        <article class="timeline-entry" id="chapter-delivery" data-chapter="delivery" data-reveal><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-date">May to August 2026 · concurrent</p><h3>Client delivery</h3><p class="timeline-role">McGraw Hill · Brain Bridge · Vantage West</p><p>Three overlapping roles spanning grounded generation, CRM integration, and confidential peer support.</p><a href="#work">Explore client work <span aria-hidden="true">↗</span></a></article>
-        <article class="timeline-entry" id="chapter-next" data-chapter="next" data-reveal><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-date">Now &amp; ahead</p><h3>Building what’s next</h3><p class="timeline-role">University of Arizona · Expected May 2027</p><p>B.S. Computer Science and B.S. Artificial Intelligence. Seeking a full-time role building useful AI systems.</p><a href="#contact">Let’s talk <span aria-hidden="true">↗</span></a></article>
-      </div></div>
-      <div class="community-strip" id="community-work" data-reveal><div class="community-copy"><p class="section-name">Beyond the code</p><h3>Building a place for builders.</h3><p>Leading Hack Arizona means creating the conditions for other people to do their best work, from sponsor outreach to a cross-functional organizing team.</p></div><div class="community-figures"><div><strong>400+</strong><span>participants</span></div><div><strong>15+</strong><span>team members</span></div><div><strong>$5K</strong><span>2026 sponsorship</span></div></div></div>
-    </section>
-    <section class="about-section section-shell" id="about" aria-labelledby="about-title">
-      <div class="about-top" data-reveal="children">
-        <div><p class="section-name">How I think</p><h2 id="about-title">The model is<br>one part of the work.</h2></div>
-        <div class="about-copy"><p>I’m drawn to the space between a promising model and a system someone can rely on.</p><p>That means understanding the workflow, grounding the output, checking the failure modes, and building the interface that makes it useful. It’s the thread connecting my work across education, healthcare, and client delivery.</p><p>Outside the code, I enjoy bringing builders together through Hack Arizona.</p></div>
-      </div>
-      <div class="skills-grid" data-reveal>
-        <div><h3>Intelligence</h3><p>RAG pipelines, agent design, LLM evaluation, Claude, Gemini, Voyage embeddings, scikit-learn</p></div>
-        <div><h3>Systems</h3><p>Python, FastAPI, PostgreSQL, pgvector, SQLModel, AWS Lambda, API Gateway, AWS CDK</p></div>
-        <div><h3>Delivery</h3><p>React, TypeScript, Tailwind, CI/CD, pytest, Playwright, Git &amp; GitHub</p></div>
-      </div>
-      <div class="education-line"><span class="education-symbol" aria-hidden="true">↗</span><div><strong>University of Arizona</strong><p>B.S. Computer Science &amp; B.S. Artificial Intelligence<br><span>Minor in Entrepreneurship and Technology Innovation</span></p></div><span class="graduation">Expected May 2027<br>Tucson, Arizona</span></div>
-    </section>
-    <footer class="contact-section section-shell" id="contact" aria-labelledby="contact-title">
-      <div class="contact-top"><p class="availability"><span aria-hidden="true"></span> Seeking full-time AI engineering roles</p><a class="back-top" href="#home" data-magnetic>Back to top <span aria-hidden="true">↑</span></a></div>
-      <div class="contact-main" data-reveal="children"><h2 id="contact-title">Let’s build<br>something useful<span>.</span></h2><div class="contact-actions"><p>A team with a real problem to solve?<br>I’d love to hear about it.</p><a class="contact-email" href="mailto:bommagani@arizona.edu" data-cursor="Say hi">bommagani@arizona.edu <span aria-hidden="true">↗</span></a><button class="copy-email" type="button" data-magnetic hidden>Copy email address</button><span class="copy-status" role="status" aria-live="polite"></span></div></div>
-      <div class="footer-bottom"><span>Sai Hitesh Bommagani</span><div><a href="https://github.com/saihitesh-14" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://linkedin.com/in/sai-hitesh-bommagani14" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="assets/sai-hitesh-resume.pdf" download>Résumé <span aria-hidden="true">↓</span></a></div><span>Built with intention. © 2026</span></div>
-    </footer>
-  </main>
-  <dialog class="case-dialog" aria-labelledby="case-title">
-    <div class="dialog-toolbar"><span>Selected work</span><button class="close-dialog" type="button" aria-label="Close case study">Close <span aria-hidden="true">×</span></button></div>
-    <div class="case-content"></div>
+  <dialog id="chapters" aria-labelledby="chapter-title">
+    <div class="index-head">
+      <h2 class="label" id="chapter-title">Still in play &nbsp; / &nbsp; Chapters</h2>
+      <button class="round close" aria-label="Close chapters" autofocus>×</button>
+    </div>
+    <nav class="contents" aria-label="Story chapters">
+      <a href="#home"><small>00</small>Opening</a>
+      <a href="#story"><small>01</small>Growing up in India</a>
+      <a href="#across"><small>02</small>Moving to America</a>
+      <a href="#chapter-community"><small>03</small>Hack Arizona</a>
+      <a href="#work"><small>04</small>Automation</a>
+      <a href="#about"><small>05</small>After hours</a>
+    </nav>
+    <div class="links">
+      <a href="case-studies.html">Work experience</a>
+      <a href="case-studies.html#skills">Skills</a>
+      <a href="assets/sai-hitesh-resume.pdf">Résumé ↗</a>
+      <a href="#contact">Contact</a>
+    </div>
   </dialog>
-  <noscript><div class="noscript-note">The full story is here. Enable JavaScript for the scroll sculpture and in-page case studies.</div></noscript>
+  <main id="main">
+    <div class="prologue" id="home">
+      <section class="cover dark" aria-labelledby="title">
+        <div class="portrait">
+          <img src="assets/story/cover.webp" alt="Sai Hitesh Bommagani speaking on stage at Hack Arizona" width="2700" height="1800" fetchpriority="high">
+        </div>
+        <div class="title-block">
+          <p class="kicker">A personal documentary</p>
+          <h1 id="title">Still in<br>play<span class="ball">.</span></h1>
+          <p class="quote">“Life kept returning my serves. I kept playing.”</p>
+        </div>
+        <div class="cover-controls">
+          <a href="#opening" class="begin">
+            <span class="round"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></span>
+            Scroll to begin
+          </a>
+          <a href="#opening" class="trailer">
+            <span class="preview"><img src="assets/story/point.webp" alt="" width="1280" height="720"></span>
+            <span>Play opening <small>00:06</small></span>
+          </a>
+        </div>
+      </section>
+      <section class="opening dark" id="opening" aria-label="Opening film">
+        <figure>
+          <video muted playsinline controls preload="none" poster="assets/story/point.webp" width="1280" height="720" aria-label="A doubles rally in India ends in applause">
+            <source src="assets/story/point.mp4" type="video/mp4">
+            <track kind="captions" label="English" srclang="en" src="assets/story/point.vtt">
+          </video>
+        </figure>
+      </section>
+    </div>
+    <section id="story" class="paper" aria-labelledby="india-title">
+      <div class="wrap scene split">
+        <div class="copy">
+          <p class="label">01 &nbsp; / &nbsp; India</p>
+          <h2 id="india-title">Before the<br>first serve.</h2>
+          <p>I was born and raised in India. If I had to sum up my childhood in one word, it would be <em>playful.</em></p>
+        </div>
+        <figure class="print car">
+          <img src="assets/story/car.webp" width="1280" height="960" loading="lazy" alt="As a kid, smiling at the camera from a little blue and white race car">
+          <figcaption>India, from the family album</figcaption>
+        </figure>
+      </div>
+      <div class="ice">
+        <div class="wrap scene">
+          <div class="spread">
+            <h3>Seventh grade.</h3>
+            <p class="script">The year I picked up a paddle.</p>
+          </div>
+          <div class="album">
+            <figure>
+              <a href="assets/story/early.webp"><img loading="lazy" src="assets/story/early.webp" width="392" height="850" alt="Two young players holding their trophies in blue table tennis shirts"></a>
+              <figcaption>Early competitions</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/story/medals.webp"><img loading="lazy" src="assets/story/medals.webp" width="534" height="950" alt="Three of us taking a selfie with medals and a cup"></a>
+              <figcaption>Medals still on</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/story/trophies.webp"><img loading="lazy" src="assets/story/trophies.webp" width="1080" height="1440" alt="Two of us holding the intercollegiate trophy beside a table tennis net"></a>
+              <figcaption>Intercollegiate champions</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/story/award.webp"><img loading="lazy" src="assets/story/award.webp" width="534" height="950" alt="The Osmania University intercollegiate table tennis winners’ plaque in my hand"></a>
+              <figcaption>December 2023</figcaption>
+            </figure>
+          </div>
+          <dialog id="album-view" aria-label="Table tennis photographs">
+            <div class="index-head">
+              <span class="label">India &nbsp; / &nbsp; Table tennis</span>
+              <button class="round close" aria-label="Close photograph" autofocus>×</button>
+            </div>
+            <figure aria-live="polite" aria-atomic="true"><figcaption></figcaption></figure>
+            <div class="album-controls">
+              <button class="round" aria-label="Previous photograph">←</button>
+              <button class="round" aria-label="Next photograph">→</button>
+            </div>
+          </dialog>
+          <p class="lead">I went on to represent my state and compete at the national level. Ask me what I like to do in my free time today and the answer is still <em>table tennis.</em></p>
+        </div>
+      </div>
+    </section>
+    <section id="across" class="blue" aria-labelledby="move-title">
+      <div class="wrap scene">
+        <div class="flight">
+        <div class="crossing split">
+          <div class="copy">
+            <p class="label">02 &nbsp; / &nbsp; A move overseas</p>
+            <h2 id="move-title">I moved to<br>the US.<br>Kept playing.</h2>
+            <p>I wanted to be independent. I wanted to achieve something big. That’s what brought me to the United States.</p>
+            <p class="distance"><b>8,600</b> <span>miles from home. When it’s noon in Tucson, it’s already half past midnight in India.</span></p>
+          </div>
+          <figure class="globe">
+            <canvas width="780" height="780" aria-label="Map tracing my move from India to Tucson, Arizona" role="img"></canvas>
+            <figcaption><button type="button" data-place="0" data-zone="Asia/Kolkata" disabled>India</button><span aria-hidden="true"></span><button type="button" data-place="1" data-zone="America/Phoenix" disabled>Tucson, AZ</button></figcaption>
+          </figure>
+        </div>
+        </div>
+        <div class="campus">
+          <figure><img loading="lazy" src="assets/story/club.webp" width="1460" height="966" alt="Five University of Arizona table tennis teammates together in the gym"><figcaption>University of Arizona Table Tennis Club</figcaption></figure>
+          <figure><img loading="lazy" src="assets/story/dorm.webp" width="540" height="720" alt="A friend and me in red and green kurtas in a dorm room"><figcaption>Back in the dorm</figcaption></figure>
+          <figure><img loading="lazy" src="assets/story/stands.webp" width="585" height="780" alt="A group selfie with friends in crowded stadium stands"><figcaption>In the stands</figcaption></figure>
+        </div>
+        <p class="lead">At the University of Arizona I found a new team. I spent two years as vice president of the Table Tennis Club and placed second at the NCTTA West Region Championships.</p>
+      </div>
+    </section>
+    <section id="chapter-community" class="hack dark" aria-labelledby="hack-title">
+      <div class="wrap scene hack-intro">
+        <p class="label">03 &nbsp; / &nbsp; Hack Arizona</p>
+        <h2 id="hack-title">The other side<br>of the table.</h2>
+        <div class="split">
+          <p class="script">I’d spent years at one kind of table. Then I had a whole room of them to run.</p>
+          <div class="copy">
+            <p>I joined Hack Arizona as an organizer and worked my way up to president. Nobody handed me a guide to running a hackathon. I had to put together a list of sponsor contacts and write the run of show myself.</p>
+            <p>This is Hack Arizona. The theme was the future of agriculture, and the clock was on the wall all day.</p>
+          </div>
+        </div>
+      </div>
+      <div class="desk" id="run-of-show">
+        <div class="desk-stage">
+          <div class="sky" aria-hidden="true"><i class="noon"></i><i class="dusk"></i><i class="stars"></i><b class="sun"></b><i class="ridge"></i><i class="mesa"></i><i class="shade"></i></div>
+          <ol class="moments">
+            <li class="start">
+              <div class="moment">
+                <p class="cue">Hack Arizona</p>
+                <h3>Run<br>the day.</h3>
+                <p class="note">Keep scrolling to bounce the ball from sunrise to the team photo.</p>
+              </div>
+              <div class="prop saguaro"><svg viewBox="0 0 400 440" aria-hidden="true"><path d="M160 300H120Q92 300 92 270V200" fill="none" stroke="#2f8f6b" stroke-width="46" stroke-linecap="round" stroke-linejoin="round" /><g class="swing" style="transform-origin:240px 320px"><path d="M200 320H262Q292 320 292 290V222" fill="none" stroke="#2f8f6b" stroke-width="46" stroke-linecap="round" stroke-linejoin="round" /><g><rect x="283" y="154" width="18" height="50" rx="7" fill="#c98a4b" /><circle cx="292" cy="112" r="50" fill="#e4493f" /><path d="M252 142Q292 168 332 142Z" fill="#c98a4b"/><path d="M264 94q10-16 28-18" fill="none" stroke="#ff8f80" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></g><path d="M280 208h24" fill="none" stroke="#2f8f6b" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" /></g><rect x="142" y="70" width="96" height="370" rx="48" fill="#2f8f6b" /><path d="M170 120V432M190 104V432M212 120V432" fill="none" stroke="#1f6b50" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/><path d="M84 206v58M100 206v58" fill="none" stroke="#1f6b50" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/><rect x="140" y="122" width="100" height="22" rx="4" fill="#ffd35a" /><rect x="140" y="130" width="100" height="6" rx="0" fill="#e4493f" /><circle cx="170" cy="176" r="9" fill="#071629" /><circle cx="212" cy="176" r="9" fill="#071629" /><circle cx="173" cy="173" r="3" fill="#faf8f0" /><circle cx="215" cy="173" r="3" fill="#faf8f0" /><path d="M174 200q17 18 34 0" fill="none" stroke="#071629" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><polygon points="190.0,42.0 195.5,54.5 209.1,53.0 201.0,64.0 209.1,75.0 195.5,73.5 190.0,86.0 184.5,73.5 170.9,75.0 179.0,64.0 170.9,53.0 184.5,54.5" fill="#ff9fb0" /><circle cx="190" cy="64" r="7" fill="#ffd35a" /></svg></div>
+            </li>
+            <li>
+              <figure><video controls muted playsinline preload="none" width="540" height="960" poster="assets/story/registration.webp" src="assets/story/registration.mp4" data-label="check-in clip" aria-label="Attendees arriving at the Hack Arizona registration table, silent"></video></figure>
+              <div class="moment">
+                <p class="cue">First thing</p>
+                <p class="time">Check-in</p>
+                <p class="note">This time, people were lining up to check in.</p>
+              </div>
+              <div class="prop"><svg viewBox="0 0 480 360" aria-hidden="true"><g class="rise"><path d="M208 40 240 120 272 40" fill="none" stroke="#3f6be8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /><rect x="182" y="96" width="116" height="142" rx="10" fill="#faf8f0" /><rect x="182" y="96" width="116" height="36" rx="10" fill="#e4493f" /><rect x="182" y="118" width="116" height="14" rx="0" fill="#e4493f" /><text x="240" y="124" font-family="Anton, Impact, sans-serif" font-size="20" text-anchor="middle" fill="#faf8f0" >HELLO</text><text x="240" y="190" font-family="Anton, Impact, sans-serif" font-size="36" text-anchor="middle" fill="#071629" textLength='92' lengthAdjust='spacingAndGlyphs'>HACKER</text><path d="M206 212h68" fill="none" stroke="#cfe0ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></g><rect x="30" y="196" width="420" height="22" rx="5" fill="#faf8f0" /><path d="M46 218H434L424 360H56Z" fill="#3f6be8"/><path d="M46 218H434L433 234H47Z" fill="#2d52bd"/><text x="240" y="314" font-family="Anton, Impact, sans-serif" font-size="58" text-anchor="middle" fill="#faf8f0" >CHECK-IN</text><rect x="70" y="172" width="58" height="24" rx="3" fill="#ffd35a" /><rect x="76" y="152" width="58" height="20" rx="3" fill="#e4493f" /><rect x="352" y="136" width="14" height="60" rx="4" fill="#cfe0ff" /><rect x="372" y="136" width="14" height="60" rx="4" fill="#cfe0ff" /><rect x="392" y="136" width="14" height="60" rx="4" fill="#cfe0ff" /></svg></div>
+            </li>
+            <li>
+              <figure><img src="assets/story/thirteen.webp" width="1220" height="915" loading="lazy" alt="A room full of people at tables under two screens counting down to the opening ceremony"></figure>
+              <div class="moment">
+                <p class="cue">Opening ceremony in</p>
+                <p class="time" data-clock>00:13:56</p>
+                <p class="note">The seats are filling up and both screens are counting down.</p>
+              </div>
+              <div class="prop"><svg viewBox="0 0 480 360" aria-hidden="true"><rect x="70" y="10" width="340" height="150" rx="8" fill="#071629" stroke="#faf8f0" stroke-width="6"/><text x="240" y="70" font-family="Anton, Impact, sans-serif" font-size="30" text-anchor="middle" fill="#ffd35a" textLength="250" lengthAdjust="spacingAndGlyphs">OPENING CEREMONY</text><text x="240" y="130" font-family="Anton, Impact, sans-serif" font-size="50" text-anchor="middle" fill="#faf8f0" textLength="270" lengthAdjust="spacingAndGlyphs">STARTS SOON</text><g class="pop" style="--i:0"><circle cx="92" cy="228" r="19" fill="#8d5a3c" /><path d="M64 280q0-32 28-32t28 32Z" fill="#ffd35a"/></g><g class="pop" style="--i:1"><circle cx="166" cy="228" r="19" fill="#f0c09a" /><path d="M138 280q0-32 28-32t28 32Z" fill="#e4493f"/></g><g class="pop" style="--i:2"><circle cx="240" cy="228" r="19" fill="#5f3a28" /><path d="M212 280q0-32 28-32t28 32Z" fill="#faf8f0"/></g><g class="pop" style="--i:3"><circle cx="314" cy="228" r="19" fill="#d99c70" /><path d="M286 280q0-32 28-32t28 32Z" fill="#2f8f6b"/></g><g class="pop" style="--i:4"><circle cx="388" cy="228" r="19" fill="#a8704a" /><path d="M360 280q0-32 28-32t28 32Z" fill="#ffd35a"/></g><rect x="61" y="268" width="62" height="44" rx="9" fill="#3f6be8" /><rect x="61" y="268" width="62" height="10" rx="5" fill="#6b8ff5" /><path d="M68 312V356M116 312V356" fill="none" stroke="#cfe0ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><rect x="135" y="268" width="62" height="44" rx="9" fill="#3f6be8" /><rect x="135" y="268" width="62" height="10" rx="5" fill="#6b8ff5" /><path d="M142 312V356M190 312V356" fill="none" stroke="#cfe0ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><rect x="209" y="268" width="62" height="44" rx="9" fill="#3f6be8" /><rect x="209" y="268" width="62" height="10" rx="5" fill="#6b8ff5" /><path d="M216 312V356M264 312V356" fill="none" stroke="#cfe0ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><rect x="283" y="268" width="62" height="44" rx="9" fill="#3f6be8" /><rect x="283" y="268" width="62" height="10" rx="5" fill="#6b8ff5" /><path d="M290 312V356M338 312V356" fill="none" stroke="#cfe0ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><rect x="357" y="268" width="62" height="44" rx="9" fill="#3f6be8" /><rect x="357" y="268" width="62" height="10" rx="5" fill="#6b8ff5" /><path d="M364 312V356M412 312V356" fill="none" stroke="#cfe0ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+            </li>
+            <li>
+              <figure><img src="assets/story/nine.webp" width="1220" height="813" loading="lazy" alt="The opening ceremony clock at under ten minutes, on the wall and on a laptop in front"></figure>
+              <div class="moment">
+                <p class="cue">Opening ceremony in</p>
+                <p class="time" data-clock>00:09:52</p>
+                <p class="note">Under ten minutes. The same clock is running on the laptop up front.</p>
+              </div>
+              <div class="prop"><svg viewBox="0 0 480 360" aria-hidden="true"><g class="rise"><rect x="230" y="14" width="226" height="96" rx="18" fill="#faf8f0" /><path d="M268 106l-34 36 70-36Z" fill="#faf8f0"/><text x="343" y="78" font-family="Anton, Impact, sans-serif" font-size="42" text-anchor="middle" fill="#071629" >WELCOME!</text></g><path d="M96 176H304L282 360H118Z" fill="#c98a4b"/><path d="M96 176H304L300 208H100Z" fill="#a86f36"/><rect x="82" y="160" width="236" height="20" rx="5" fill="#e0a565" /><circle cx="200" cy="270" r="36" fill="#071629" /><polygon points="200.0,246.0 205.9,261.8 222.8,262.6 209.6,273.1 214.1,289.4 200.0,280.1 185.9,289.4 190.4,273.1 177.2,262.6 194.1,261.8" fill="#ffd35a" /><rect x="226" y="112" width="78" height="48" rx="5" fill="#93a5c9" /><rect x="232" y="118" width="66" height="36" rx="2" fill="#071629" /><path d="M148 160V110q0-16 16-22" fill="none" stroke="#cfe0ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><rect x="156" y="58" width="26" height="40" rx="13" fill="#071629" stroke="#faf8f0" stroke-width="4"/><path d="M130 56q-14 20 0 42M108 42q-24 34 0 70" fill="none" stroke="#ffd35a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" class="wave"/></svg></div>
+            </li>
+            <li>
+              <figure><video controls muted playsinline preload="none" width="540" height="960" poster="assets/story/pizza.webp" src="assets/story/pizza.mp4" data-label="pizza clip" aria-label="A smiling volunteer lifting a slice of pizza, silent"></video></figure>
+              <div class="moment">
+                <p class="cue">In between</p>
+                <p class="time">Pizza</p>
+                <p class="note">More than 150 people came to Hack Arizona. They get hungry.</p>
+              </div>
+              <div class="prop pizza"><svg viewBox="0 0 480 360" aria-hidden="true"><circle cx="240" cy="186" r="172" fill="#b9c6df" /><circle cx="240" cy="186" r="164" fill="#dfe7f6" /><text x="240" y="204" font-family="Anton, Impact, sans-serif" font-size="46" text-anchor="middle" fill="#071629" >ALL GONE</text><g class="slice" style="--i:0"><path d="M240 186L400.0 186.0A160 160 0 0 1 353.1 299.1Z" fill="#d98d3f"/><path d="M240 186L380.0 186.0A140 140 0 0 1 339.0 285.0Z" fill="#ffd35a" stroke="#e9b23c" stroke-width="3"/><circle cx="297.3" cy="209.7" r="13" fill="#c4372f" /><circle cx="293.3" cy="205.7" r="4" fill="#ea7568" /><circle cx="345.3" cy="209.9" r="13" fill="#c4372f" /><circle cx="341.3" cy="205.9" r="4" fill="#ea7568" /><circle cx="332.9" cy="248.6" r="13" fill="#c4372f" /><circle cx="328.9" cy="244.6" r="4" fill="#ea7568" /></g><g class="slice" style="--i:1"><path d="M240 186L353.1 299.1A160 160 0 0 1 240.0 346.0Z" fill="#d98d3f"/><path d="M240 186L339.0 285.0A140 140 0 0 1 240.0 326.0Z" fill="#ffd35a" stroke="#e9b23c" stroke-width="3"/><circle cx="263.7" cy="243.3" r="13" fill="#c4372f" /><circle cx="259.7" cy="239.3" r="4" fill="#ea7568" /><circle cx="297.6" cy="277.3" r="13" fill="#c4372f" /><circle cx="293.6" cy="273.3" r="4" fill="#ea7568" /><circle cx="261.4" cy="295.9" r="13" fill="#c4372f" /><circle cx="257.4" cy="291.9" r="4" fill="#ea7568" /></g><g class="slice" style="--i:2"><path d="M240 186L240.0 346.0A160 160 0 0 1 126.9 299.1Z" fill="#d98d3f"/><path d="M240 186L240.0 326.0A140 140 0 0 1 141.0 285.0Z" fill="#ffd35a" stroke="#e9b23c" stroke-width="3"/><circle cx="216.3" cy="243.3" r="13" fill="#c4372f" /><circle cx="212.3" cy="239.3" r="4" fill="#ea7568" /><circle cx="216.1" cy="291.3" r="13" fill="#c4372f" /><circle cx="212.1" cy="287.3" r="4" fill="#ea7568" /><circle cx="177.4" cy="278.9" r="13" fill="#c4372f" /><circle cx="173.4" cy="274.9" r="4" fill="#ea7568" /></g><g class="slice" style="--i:3"><path d="M240 186L126.9 299.1A160 160 0 0 1 80.0 186.0Z" fill="#d98d3f"/><path d="M240 186L141.0 285.0A140 140 0 0 1 100.0 186.0Z" fill="#ffd35a" stroke="#e9b23c" stroke-width="3"/><circle cx="182.7" cy="209.7" r="13" fill="#c4372f" /><circle cx="178.7" cy="205.7" r="4" fill="#ea7568" /><circle cx="148.7" cy="243.6" r="13" fill="#c4372f" /><circle cx="144.7" cy="239.6" r="4" fill="#ea7568" /><circle cx="130.1" cy="207.4" r="13" fill="#c4372f" /><circle cx="126.1" cy="203.4" r="4" fill="#ea7568" /></g><g class="slice" style="--i:4"><path d="M240 186L80.0 186.0A160 160 0 0 1 126.9 72.9Z" fill="#d98d3f"/><path d="M240 186L100.0 186.0A140 140 0 0 1 141.0 87.0Z" fill="#ffd35a" stroke="#e9b23c" stroke-width="3"/><circle cx="182.7" cy="162.3" r="13" fill="#c4372f" /><circle cx="178.7" cy="158.3" r="4" fill="#ea7568" /><circle cx="134.7" cy="162.1" r="13" fill="#c4372f" /><circle cx="130.7" cy="158.1" r="4" fill="#ea7568" /><circle cx="147.1" cy="123.4" r="13" fill="#c4372f" /><circle cx="143.1" cy="119.4" r="4" fill="#ea7568" /></g><g class="slice" style="--i:5"><path d="M240 186L126.9 72.9A160 160 0 0 1 240.0 26.0Z" fill="#d98d3f"/><path d="M240 186L141.0 87.0A140 140 0 0 1 240.0 46.0Z" fill="#ffd35a" stroke="#e9b23c" stroke-width="3"/><circle cx="216.3" cy="128.7" r="13" fill="#c4372f" /><circle cx="212.3" cy="124.7" r="4" fill="#ea7568" /><circle cx="182.4" cy="94.7" r="13" fill="#c4372f" /><circle cx="178.4" cy="90.7" r="4" fill="#ea7568" /><circle cx="218.6" cy="76.1" r="13" fill="#c4372f" /><circle cx="214.6" cy="72.1" r="4" fill="#ea7568" /></g><g class="slice" style="--i:6"><path d="M240 186L240.0 26.0A160 160 0 0 1 353.1 72.9Z" fill="#d98d3f"/><path d="M240 186L240.0 46.0A140 140 0 0 1 339.0 87.0Z" fill="#ffd35a" stroke="#e9b23c" stroke-width="3"/><circle cx="263.7" cy="128.7" r="13" fill="#c4372f" /><circle cx="259.7" cy="124.7" r="4" fill="#ea7568" /><circle cx="263.9" cy="80.7" r="13" fill="#c4372f" /><circle cx="259.9" cy="76.7" r="4" fill="#ea7568" /><circle cx="302.6" cy="93.1" r="13" fill="#c4372f" /><circle cx="298.6" cy="89.1" r="4" fill="#ea7568" /></g><g class="slice" style="--i:7"><path d="M240 186L353.1 72.9A160 160 0 0 1 400.0 186.0Z" fill="#d98d3f"/><path d="M240 186L339.0 87.0A140 140 0 0 1 380.0 186.0Z" fill="#ffd35a" stroke="#e9b23c" stroke-width="3"/><circle cx="297.3" cy="162.3" r="13" fill="#c4372f" /><circle cx="293.3" cy="158.3" r="4" fill="#ea7568" /><circle cx="331.3" cy="128.4" r="13" fill="#c4372f" /><circle cx="327.3" cy="124.4" r="4" fill="#ea7568" /><circle cx="349.9" cy="164.6" r="13" fill="#c4372f" /><circle cx="345.9" cy="160.6" r="4" fill="#ea7568" /></g><path d="M150 356h180" fill="none" stroke="#cfe0ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+            </li>
+            <li>
+              <figure><img src="assets/story/ninety.webp" width="1220" height="813" loading="lazy" alt="Teams working on laptops below a clock showing how much hacking time is left"></figure>
+              <div class="moment">
+                <p class="cue">Hacking ends in</p>
+                <p class="time" data-clock>01:33:12</p>
+                <p class="note">Submissions close when this runs out. Heads down at every table.</p>
+              </div>
+              <div class="prop"><svg viewBox="0 0 480 360" aria-hidden="true"><rect x="76" y="40" width="328" height="232" rx="16" fill="#93a5c9" /><rect x="90" y="54" width="300" height="204" rx="6" fill="#071629" /><circle cx="108" cy="70" r="5" fill="#e4493f" /><circle cx="124" cy="70" r="5" fill="#ffd35a" /><circle cx="140" cy="70" r="5" fill="#2f8f6b" /><path d="M112 98h110" fill="none" stroke="#ffd35a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="type" pathLength="1" style="--i:0"/><path d="M112 123h190" fill="none" stroke="#cfe0ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="type" pathLength="1" style="--i:1"/><path d="M138 148h150" fill="none" stroke="#7ed3ae" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="type" pathLength="1" style="--i:2"/><path d="M138 173h210" fill="none" stroke="#cfe0ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="type" pathLength="1" style="--i:3"/><path d="M164 198h120" fill="none" stroke="#ff8f80" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="type" pathLength="1" style="--i:4"/><path d="M138 223h90" fill="none" stroke="#ffd35a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="type" pathLength="1" style="--i:5"/><g class="rise"><circle cx="340" cy="206" r="38" fill="#2f8f6b" /><path d="M322 206l13 14 24-28" fill="none" stroke="#faf8f0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" /></g><path d="M40 274H440L464 340Q466 356 450 356H30Q14 356 16 340Z" fill="#cfe0ff"/><path d="M76 288H404L412 316H68Z" fill="#93a5c9"/><path d="M200 334h80" fill="none" stroke="#93a5c9" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+            </li>
+            <li>
+              <figure><img src="assets/story/high-five.webp" width="1220" height="813" loading="lazy" alt="Two people high-five under a clock with a minute and 39 seconds left"></figure>
+              <div class="moment">
+                <p class="cue">Hacking ends in</p>
+                <p class="time" data-clock>00:01:39</p>
+                <p class="note">A minute and a half left, and they’re already celebrating.</p>
+              </div>
+              <div class="prop five"><svg viewBox="0 0 480 360" aria-hidden="true"><g class="burst"><polygon points="240.0,8.0 257.4,55.1 296.0,23.0 287.5,72.5 337.0,64.0 304.9,102.6 352.0,120.0 304.9,137.4 337.0,176.0 287.5,167.5 296.0,217.0 257.4,184.9 240.0,232.0 222.6,184.9 184.0,217.0 192.5,167.5 143.0,176.0 175.1,137.4 128.0,120.0 175.1,102.6 143.0,64.0 192.5,72.5 184.0,23.0 222.6,55.1" fill="#ffd35a" /></g><g class="left"><g transform=""><g transform="translate(20 0) rotate(8 130 300)"><rect x="94" y="232" width="66" height="128" rx="10" fill="#3f6be8" /><rect x="88" y="226" width="78" height="22" rx="8" fill="#faf8f0" /><rect x="104" y="180" width="46" height="60" rx="0" fill="#a8704a" /><rect x="86" y="74" width="20" height="96" rx="10" fill="#a8704a" /><rect x="108" y="58" width="20" height="96" rx="10" fill="#a8704a" /><rect x="130" y="62" width="20" height="96" rx="10" fill="#a8704a" /><rect x="152" y="80" width="20" height="96" rx="10" fill="#a8704a" /><rect x="86" y="128" width="86" height="78" rx="24" fill="#a8704a" /><path d="M92 178L66 142" fill="none" stroke="#a8704a" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" /></g></g></g><g class="right"><g transform="translate(480 0) scale(-1 1)"><g transform="translate(20 0) rotate(8 130 300)"><rect x="94" y="232" width="66" height="128" rx="10" fill="#e4493f" /><rect x="88" y="226" width="78" height="22" rx="8" fill="#faf8f0" /><rect x="104" y="180" width="46" height="60" rx="0" fill="#e3ab80" /><rect x="86" y="74" width="20" height="96" rx="10" fill="#e3ab80" /><rect x="108" y="58" width="20" height="96" rx="10" fill="#e3ab80" /><rect x="130" y="62" width="20" height="96" rx="10" fill="#e3ab80" /><rect x="152" y="80" width="20" height="96" rx="10" fill="#e3ab80" /><rect x="86" y="128" width="86" height="78" rx="24" fill="#e3ab80" /><path d="M92 178L66 142" fill="none" stroke="#e3ab80" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" /></g></g></g></svg></div>
+            </li>
+            <li>
+              <figure><video controls muted playsinline preload="none" width="540" height="960" poster="assets/story/judging.webp" src="assets/story/judging.mp4" data-label="judging clip" aria-label="People reviewing projects together during judging, silent"></video></figure>
+              <div class="moment">
+                <p class="cue">5:30 PM</p>
+                <p class="time">Judging</p>
+                <p class="note">There was no guide for this part. I had to figure out how judging would work.</p>
+              </div>
+              <div class="prop"><svg viewBox="0 0 480 360" aria-hidden="true"><rect x="116" y="40" width="248" height="316" rx="16" fill="#a86f36" /><rect x="134" y="68" width="212" height="268" rx="6" fill="#faf8f0" /><rect x="188" y="22" width="104" height="54" rx="12" fill="#93a5c9" /><circle cx="240" cy="38" r="8" fill="#071629" /><rect x="152" y="116" width="38" height="38" rx="7" fill="#cfe0ff" /><path d="M160 135l9 10 16-20" fill="none" stroke="#2f8f6b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" class="type" pathLength="1" style="--i:0"/><path d="M212 127h112M212 145h70" fill="none" stroke="#aab8d4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><rect x="152" y="178" width="38" height="38" rx="7" fill="#cfe0ff" /><path d="M160 197l9 10 16-20" fill="none" stroke="#2f8f6b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" class="type" pathLength="1" style="--i:2"/><path d="M212 189h112M212 207h70" fill="none" stroke="#aab8d4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><rect x="152" y="240" width="38" height="38" rx="7" fill="#cfe0ff" /><path d="M160 259l9 10 16-20" fill="none" stroke="#2f8f6b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" class="type" pathLength="1" style="--i:4"/><path d="M212 251h112M212 269h70" fill="none" stroke="#aab8d4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><g class="rise"><circle cx="368" cy="278" r="52" fill="#ffd35a" /><circle cx="368" cy="278" r="42" fill="#ffe497" /><text x="368" y="298" font-family="Anton, Impact, sans-serif" font-size="54" text-anchor="middle" fill="#071629" >1ST</text></g></svg></div>
+            </li>
+            <li>
+              <figure><img src="assets/story/team.webp" width="1350" height="900" loading="lazy" alt="The Hack Arizona team under a red, white and blue balloon arch"></figure>
+              <div class="moment">
+                <p class="cue">The people behind it</p>
+                <p class="time">Our team</p>
+                <p class="note">We built the event from the ground up. Twice.</p>
+              </div>
+              <div class="prop arch"><svg viewBox="0 0 480 360" aria-hidden="true"><g class="pop" style="--i:0"><circle cx="140" cy="236" r="17" fill="#8d5a3c" /><path d="M117 356V282q0-24 23-24t23 24V356Z" fill="#5d6b88"/></g><g class="pop" style="--i:1"><circle cx="190" cy="236" r="17" fill="#e3ab80" /><path d="M167 356V282q0-24 23-24t23 24V356Z" fill="#5d6b88"/></g><g class="pop" style="--i:2"><circle cx="240" cy="236" r="17" fill="#a8704a" /><path d="M217 356V282q0-24 23-24t23 24V356Z" fill="#2f8f6b"/></g><g class="pop" style="--i:3"><circle cx="290" cy="236" r="17" fill="#5f3a28" /><path d="M267 356V282q0-24 23-24t23 24V356Z" fill="#5d6b88"/></g><g class="pop" style="--i:4"><circle cx="340" cy="236" r="17" fill="#d99c70" /><path d="M317 356V282q0-24 23-24t23 24V356Z" fill="#5d6b88"/></g><circle cx="72" cy="276" r="24" fill="#22428f" /><circle cx="60" cy="318" r="24" fill="#3f6be8" /><circle cx="84" cy="338" r="24" fill="#e4493f" /><circle cx="408" cy="276" r="24" fill="#3f6be8" /><circle cx="420" cy="318" r="24" fill="#22428f" /><circle cx="396" cy="338" r="24" fill="#faf8f0" /><g class="float" style="--i:0"><circle cx="72.0" cy="232.0" r="25" fill="#3f6be8" /><circle cx="64.5" cy="223.2" r="5.0" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:5"><circle cx="77.7" cy="188.5" r="25" fill="#faf8f0" /><circle cx="70.2" cy="179.8" r="5.0" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:10"><circle cx="94.5" cy="148.0" r="25" fill="#e4493f" /><circle cx="87.0" cy="139.2" r="5.0" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:2"><circle cx="121.2" cy="113.2" r="25" fill="#22428f" /><circle cx="113.7" cy="104.5" r="5.0" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:7"><circle cx="156.0" cy="86.5" r="25" fill="#22428f" /><circle cx="148.5" cy="77.8" r="5.0" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:12"><circle cx="196.5" cy="69.7" r="25" fill="#3f6be8" /><circle cx="189.0" cy="61.0" r="5.0" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:4"><circle cx="240.0" cy="64.0" r="25" fill="#faf8f0" /><circle cx="232.5" cy="55.2" r="5.0" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:9"><circle cx="283.5" cy="69.7" r="25" fill="#e4493f" /><circle cx="276.0" cy="61.0" r="5.0" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:1"><circle cx="324.0" cy="86.5" r="25" fill="#22428f" /><circle cx="316.5" cy="77.8" r="5.0" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:6"><circle cx="358.8" cy="113.2" r="25" fill="#22428f" /><circle cx="351.3" cy="104.5" r="5.0" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:11"><circle cx="385.5" cy="148.0" r="25" fill="#3f6be8" /><circle cx="378.0" cy="139.2" r="5.0" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:3"><circle cx="402.3" cy="188.5" r="25" fill="#faf8f0" /><circle cx="394.8" cy="179.8" r="5.0" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:8"><circle cx="408.0" cy="232.0" r="25" fill="#e4493f" /><circle cx="400.5" cy="223.2" r="5.0" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:3"><circle cx="40.0" cy="232.0" r="21" fill="#22428f" /><circle cx="33.7" cy="224.7" r="4.2" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:8"><circle cx="46.8" cy="180.2" r="21" fill="#22428f" /><circle cx="40.5" cy="172.9" r="4.2" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:0"><circle cx="66.8" cy="132.0" r="21" fill="#3f6be8" /><circle cx="60.5" cy="124.7" r="4.2" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:5"><circle cx="98.6" cy="90.6" r="21" fill="#faf8f0" /><circle cx="92.3" cy="83.2" r="4.2" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:10"><circle cx="140.0" cy="58.8" r="21" fill="#e4493f" /><circle cx="133.7" cy="51.4" r="4.2" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:2"><circle cx="188.2" cy="38.8" r="21" fill="#22428f" /><circle cx="181.9" cy="31.5" r="4.2" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:7"><circle cx="240.0" cy="32.0" r="21" fill="#22428f" /><circle cx="233.7" cy="24.6" r="4.2" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:12"><circle cx="291.8" cy="38.8" r="21" fill="#3f6be8" /><circle cx="285.5" cy="31.5" r="4.2" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:4"><circle cx="340.0" cy="58.8" r="21" fill="#faf8f0" /><circle cx="333.7" cy="51.4" r="4.2" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:9"><circle cx="381.4" cy="90.6" r="21" fill="#e4493f" /><circle cx="375.1" cy="83.2" r="4.2" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:1"><circle cx="413.2" cy="132.0" r="21" fill="#22428f" /><circle cx="406.9" cy="124.7" r="4.2" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:6"><circle cx="433.2" cy="180.2" r="21" fill="#22428f" /><circle cx="426.9" cy="172.9" r="4.2" fill="#ffffff" opacity=".6"/></g><g class="float" style="--i:11"><circle cx="440.0" cy="232.0" r="21" fill="#3f6be8" /><circle cx="433.7" cy="224.6" r="4.2" fill="#ffffff" opacity=".6"/></g><polygon points="240.0,2.0 246.1,27.2 268.3,13.7 254.8,35.9 280.0,42.0 254.8,48.1 268.3,70.3 246.1,56.8 240.0,82.0 233.9,56.8 211.7,70.3 225.2,48.1 200.0,42.0 225.2,35.9 211.7,13.7 233.9,27.2" fill="#e4493f" /><polygon points="92.0,98.0 96.9,118.2 114.6,107.4 103.8,125.1 124.0,130.0 103.8,134.9 114.6,152.6 96.9,141.8 92.0,162.0 87.1,141.8 69.4,152.6 80.2,134.9 60.0,130.0 80.2,125.1 69.4,107.4 87.1,118.2" fill="#e4493f" /><polygon points="388.0,98.0 392.9,118.2 410.6,107.4 399.8,125.1 420.0,130.0 399.8,134.9 410.6,152.6 392.9,141.8 388.0,162.0 383.1,141.8 365.4,152.6 376.2,134.9 356.0,130.0 376.2,125.1 365.4,107.4 383.1,118.2" fill="#e4493f" /></svg></div>
+            </li>
+          </ol>
+          <svg class="bounce" viewBox="0 0 60 60" aria-hidden="true"><defs><radialGradient id="shine" cx=".37" cy=".3" r=".75"><stop stop-color="#fff0b0"/><stop offset=".5" stop-color="#ffd24c"/><stop offset="1" stop-color="#e39a1f"/></radialGradient></defs><circle cx="30" cy="30" r="29" fill="url(#shine)"/><g class="stamp"><polygon points="30.0,19.0 32.7,26.3 40.5,26.6 34.4,31.4 36.5,38.9 30.0,34.6 23.5,38.9 25.6,31.4 19.5,26.6 27.3,26.3" fill="#a8651a"/></g></svg>
+          <div class="stops" hidden><button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3l4 5 4-5M6 8h12v13H6zM9 17h6M12 11.5v2.5"/></svg><span>Check-in</span></button><button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v9h10V4M7 13v7M17 13v7M7 4h10"/></svg><span>Seats</span></button><button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0zM5.500 11a6.500 6.500 0 0 0 13 0M12 17.500V21M8.500 21h7"/></svg><span>Opening</span></button><button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.500Q12 1.500 21 6.500L12 21.500zM4.500 9q7.500-4 15 0M10 12h.01M14 11.500h.01M12 16h.01"/></svg><span>Pizza</span></button><button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v10H5zM2 19h20M10 8l-2 2 2 2M14 8l2 2-2 2"/></svg><span>Hacking</span></button><button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12V5.500a1.500 1.500 0 0 1 3 0V4a1.500 1.500 0 0 1 3 0v2a1.500 1.500 0 0 1 3 0v8a7 7 0 0 1-7 7c-3 0-4-2-6-6a1.500 1.500 0 0 1 2.500-1.500L8 15zM11 5.500V11M14 6v5"/></svg><span>Last minute</span></button><button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h12v16H6zM9 3h6v4H9zM9 12l1.500 1.500L13 11M9 17h6"/></svg><span>Judging</span></button><button type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a5.500 6.500 0 0 1 0 13 5.500 6.500 0 0 1 0-13zM12 16l-1.500 2h3zM12 18q-2 2 0 4"/></svg><span>Team</span></button></div>
+        </div>
+      </div>
+      <div class="rally blue won" id="sponsors">
+        <div class="wrap scene">
+          <h3>A lot of sponsors<br>said no.</h3>
+          <div class="table">
+            <div class="near">
+              <p>I changed how we reached out and kept looking for people who would take a chance on us. In 2026, I secured $25,000 in sponsorship.</p>
+            </div>
+            <div class="far"><p class="answers"><span>No. </span><span>No. </span><span>No. </span><span>No. </span><span>No. </span><span>Yes.</span></p></div>
+            <svg class="paddle mine" viewBox="0 0 120 170" aria-hidden="true"><g><rect x="51" y="108" width="18" height="50" rx="7" fill="#c98a4b" /><circle cx="60" cy="60" r="56" fill="#e4493f" /><path d="M15 94Q60 123 105 94Z" fill="#c98a4b"/><path d="M29 40q11-18 31-20" fill="none" stroke="#ff8f80" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></g></svg>
+            <svg class="paddle theirs" viewBox="0 0 120 170" aria-hidden="true"><g><rect x="51" y="108" width="18" height="50" rx="7" fill="#c98a4b" /><circle cx="60" cy="60" r="56" fill="#e4493f" /><path d="M15 94Q60 123 105 94Z" fill="#c98a4b"/><path d="M29 40q11-18 31-20" fill="none" stroke="#ff8f80" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /></g></svg>
+            <span class="rally-ball" aria-hidden="true"></span>
+          </div>
+          <p class="script">Every no is just a let. I serve again.</p>
+          <p class="fine">A simplified version of how it went.</p>
+        </div>
+      </div>
+      <div class="paper">
+        <div class="wrap scene split people" id="community-work">
+          <figure><img src="assets/story/talk.webp" alt="Speaking in front of the Hack Arizona and AgX logos" loading="lazy" width="1250" height="833"></figure>
+          <div class="copy">
+            <h3>Then we did<br>it again.</h3>
+            <p>One of the hardest parts was keeping a team of 15+ organizers working together while I was still raising the money.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="ice" id="work" aria-labelledby="work-title">
+      <div class="wrap scene">
+        <div class="split work-intro">
+          <div class="copy">
+            <p class="label">04 &nbsp; / &nbsp; Automation</p>
+            <h2 id="work-title">What can I<br>automate?</h2>
+            <p>I heard a lot of no’s when I was looking for work, too. People passed on my ideas and on things I’d built. I kept coming back to automation. At Komatsu, that meant timesheets.</p>
+            <p class="script">What makes me happy is watching a task run on its own for the first time.</p>
+          </div>
+          <figure class="stack">
+            <img src="assets/story/komatsu.webp" loading="lazy" alt="Presenting DayRecap to a group at Komatsu" width="1640" height="950">
+            <img src="assets/story/demo.webp" loading="lazy" alt="Three of us in matching blue shirts during the presentation" width="1270" height="847">
+            <figcaption><b>Komatsu</b> Our final presentation of DayRecap.</figcaption>
+          </figure>
+        </div>
+        <div class="recap">
+        <div class="example split" id="project-komatsu">
+          <div class="copy">
+            <h3>A day in a sentence.</h3>
+            <p>At Komatsu, I led the frontend work on DayRecap. You tell the assistant how you spent your day. It drafts your timesheet. I built the conversation and the panel where you check the hours before they go to Harvest.</p>
+            <a class="text-link" href="case-studies.html#komatsu">Inside DayRecap <span>↗</span></a>
+          </div>
+          <div class="sample">
+            <div class="sample-head"><strong>DayRecap</strong><span>Illustrative demo</span></div>
+            <ol class="steps"><li>You say it</li><li>It drafts it</li><li>You check it</li></ol>
+            <p class="said-day">“I spent <mark>three hours testing the app</mark> and <mark>two writing docs</mark>.”</p>
+            <div class="draft">
+              <div>Testing <b>3 h</b></div>
+              <div>Documentation <b>2 h</b></div>
+              <div><strong>Total</strong><strong>5 h</strong></div>
+            </div>
+            <div class="sample-end">
+              <span role="status">Sample only. Nothing is sent.</span>
+              <button type="button" hidden>Confirm hours</button>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+      <div class="paper">
+        <div class="wrap scene">
+          <div class="split selected">
+            <div class="copy">
+              <h3 class="decision">Who gets to decide?</h3>
+              <p>Each one plays as you scroll, or press the buttons yourself. The sample data is made up. The decisions are the ones I worked on.</p>
+            </div>
+            <figure class="stack">
+              <img src="assets/story/vantage.webp" alt="Presenting our credit union project at Vantage West" width="1520" height="1014" loading="lazy">
+              <img src="assets/story/cucan.webp" alt="Our team in front of the CUCAN logo" width="1160" height="862" loading="lazy">
+              <figcaption><b>Vantage West</b> Presenting CUCAN, our credit union project.</figcaption>
+            </figure>
+          </div>
+          <div class="cases">
+            <article class="case" id="project-vantage">
+              <div>
+                <h4><a href="case-studies.html#vantage">Vantage West <span aria-hidden="true">↗</span></a></h4>
+                <p>Two credit unions can ask for help and offer it anonymously. I built the step where both have to agree before either identity is revealed.</p>
+              </div>
+              <div class="panel" data-demo>
+                <div class="parties"><div><span class="off redacted" aria-label="Name hidden"></span><b class="on">Credit union A</b><small>Needs help</small></div><div><span class="off redacted" aria-label="Name hidden"></span><b class="on">Credit union B</b><small>Can help</small></div></div>
+                <div class="panel-end"><p role="status"><span class="off">Names stay hidden until both agree.</span><span class="on">Both agreed. Names revealed.</span></p><div><button type="button" aria-pressed="false" hidden>A agrees</button><button type="button" aria-pressed="false" hidden>B agrees</button></div></div>
+              </div>
+            </article>
+            <article class="case" id="project-mypeps">
+              <div>
+                <h4><a href="case-studies.html#healthcare">MyPeps <span aria-hidden="true">↗</span></a></h4>
+                <p>I built the part that reads a photo or PDF of a lab report and checks the values against their reference ranges. A licensed provider signs off before the patient sees the analysis.</p>
+                <a class="product-link" href="https://www.mypeps.com/" target="_blank" rel="noopener noreferrer">Visit MyPeps <span aria-hidden="true">↗</span></a>
+              </div>
+              <div class="panel" data-demo>
+                <div class="lab"><b>Glucose</b><span>92 mg/dL</span><i style="--at:62%" aria-hidden="true"></i><small>Range 70 to 99</small></div>
+                <div class="lab low"><b>Vitamin D</b><span>24 ng/mL</span><i style="--at:14%" aria-hidden="true"></i><small>Range 30 to 100</small></div>
+                <div class="panel-end"><p role="status"><span class="off">Waiting for a provider. The patient can’t see this yet.</span><span class="on">Signed off. The patient can see it now.</span></p><div><button type="button" aria-pressed="false" hidden>Sign off</button></div></div>
+              </div>
+            </article>
+            <article class="case" id="project-mcgraw">
+              <div>
+                <h4><a href="case-studies.html#mcgraw">McGraw Hill <span aria-hidden="true">↗</span></a></h4>
+                <p>An instructor can trace a generated lesson back to the course textbook. If the book can’t support a request, my system stops.</p>
+              </div>
+              <div class="panel" data-demo>
+                <p class="ask"><span class="off">“Plan a lesson on supply and demand.”</span><span class="on">“Plan a lesson on photosynthesis.”</span></p>
+                <div class="page" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="panel-end"><p role="status"><span class="off">Found in the economics textbook. Lesson cited.</span><span class="on">Stopped. The economics textbook doesn’t cover this.</span></p><div><button type="button" aria-pressed="false" hidden>Ask off topic</button></div></div>
+              </div>
+            </article>
+            <article class="case" id="project-brainbridge">
+              <div>
+                <h4><a href="case-studies.html#brainbridge">Brain Bridge Labs <span aria-hidden="true">↗</span></a></h4>
+                <p>I connected website inquiries to the sales team’s CRM. Every lead showed up with the same source, so I tracked down the bug and restored attribution across 35+ campaigns.</p>
+                <a class="product-link" href="https://dev.brainbridge.app/ai-teammates" target="_blank" rel="noopener noreferrer">Explore Brain Bridge’s AI TeamMates <span aria-hidden="true">↗</span></a>
+              </div>
+              <div class="panel" data-demo>
+                <div class="lead-row"><span>Lead 1</span><b class="off">Fallback source</b><b class="on">Newsletter</b></div>
+                <div class="lead-row"><span>Lead 2</span><b class="off">Fallback source</b><b class="on">Search ad</b></div>
+                <div class="lead-row"><span>Lead 3</span><b class="off">Fallback source</b><b class="on">Webinar</b></div>
+                <div class="panel-end"><p role="status"><span class="off">Every lead looks the same.</span><span class="on">Now you can see which campaign worked.</span></p><div><button type="button" aria-pressed="false" hidden>Fix the bug</button></div></div>
+              </div>
+            </article>
+            <article class="case" id="project-research">
+              <div>
+                <h4><a href="case-studies.html#research">Office of Responsible AI <span aria-hidden="true">↗</span></a></h4>
+                <p>When someone uses AI in their work, how should they say so? I research how universities and companies handle that question.</p>
+              </div>
+              <div class="panel" data-demo>
+                <div class="paper-note"><b>Final report</b><p class="off">By a student.</p><p class="on">By a student. <mark>AI helped with the outline. I wrote and checked the rest.</mark></p></div>
+                <div class="panel-end"><p role="status"><span class="off">Did AI help? The reader can’t tell.</span><span class="on">Now the reader knows.</span></p><div><button type="button" aria-pressed="false" hidden>Add a disclosure</button></div></div>
+              </div>
+            </article>
+          </div>
+          <div class="work-links" id="public-projects">
+            <a class="text-link" href="case-studies.html">Work experience <span>↗</span></a>
+            <a class="text-link" href="case-studies.html#projects">Public projects <span>↗</span></a>
+            <a class="text-link" href="case-studies.html#skills">Skills &amp; education <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="closing dark" aria-labelledby="closing-title">
+      <div class="wrap scene split">
+        <div class="copy">
+          <p class="label">05 &nbsp; / &nbsp; After hours</p>
+          <h2 id="closing-title">Still in play<span class="ball">.</span></h2>
+          <p>Working made me think more about what I want time for. Friends. Video games. And, if you give me a choice, another game of table tennis.</p>
+          <p class="script">I want to do something big without missing the little things.</p>
+          <a class="trailer" href="assets/story/opening.mp4" id="replay" aria-controls="player">
+            <span class="preview"><img src="assets/story/opening.webp" loading="lazy" width="1280" height="720" alt=""></span>
+            <span>One more point <small>00:09</small></span>
+          </a>
+          <p><a href="assets/story/full-match.mp4" aria-controls="full-match" class="watch-full">
+            <span aria-hidden="true">▶</span> Watch full U.S. recording <small>05:52</small>
+          </a></p>
+        </div>
+        <img class="night" loading="lazy" src="assets/story/night.webp" alt="Four friends with arms over each other’s shoulders on the yellow line of a road at night" width="1065" height="1420">
+      </div>
+    </section>
+    <dialog id="full-match" class="film-player" aria-label="Full U.S. recording">
+      <div class="index-head"><span class="label">Table tennis &nbsp; / &nbsp; USA</span><button class="round close" aria-label="Close film" autofocus>×</button></div>
+      <video muted controls playsinline preload="none" width="1280" height="720" aria-label="Full table tennis recording in the U.S. gym">
+        <source src="assets/story/full-match.mp4" type="video/mp4">
+        <track kind="captions" label="English" srclang="en" src="assets/story/full-match.vtt">
+      </video>
+    </dialog>
+    <dialog id="player" class="film-player" aria-label="One more point">
+      <div class="index-head"><span class="label">One more point &nbsp; / &nbsp; India and the U.S.</span><button class="round close" aria-label="Close film" autofocus>×</button></div>
+      <video muted controls playsinline preload="none" poster="assets/story/opening.webp" width="1280" height="720" aria-label="Table tennis highlights from India and the U.S.">
+        <source src="assets/story/opening.mp4" type="video/mp4">
+        <track kind="captions" label="English" srclang="en" src="assets/story/opening.vtt">
+      </video>
+    </dialog>
+  </main>
+  <footer class="dark" id="contact">
+    <div class="wrap">
+      <h2 class="label">Get in touch</h2>
+      <a class="email" href="mailto:bommagani@arizona.edu">bommagani@arizona.edu <span aria-hidden="true">↗</span></a>
+      <div class="foot">
+        <strong>Sai Hitesh Bommagani</strong>
+        <div class="links">
+          <a href="https://github.com/saihitesh-14">GitHub ↗</a>
+          <a href="https://linkedin.com/in/sai-hitesh-bommagani14">LinkedIn ↗</a>
+          <a href="assets/sai-hitesh-resume.pdf" download>Résumé ↓</a>
+        </div>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
