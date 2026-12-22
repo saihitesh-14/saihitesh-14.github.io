@@ -1,6 +1,6 @@
 # Still in Play — Sai Hitesh Bommagani
 
-The homepage is a scroll documentary with direct links to the work and contact details. `case-studies.html` is the work timeline: roles, dates and results, then public repositories, education and technical skills. The MyPeps and Brain Bridge Labs screenshots in `assets/story/*-site.webp` need retaking if those sites change. Both pages use semantic HTML and the same stylesheet.
+The homepage is a scroll documentary with direct links to the work and contact details. `work-experience.html` is the work timeline: roles, dates and results, then public repositories, education and technical skills. The MyPeps and Brain Bridge Labs screenshots in `assets/story/*-site.webp` need retaking if those sites change. Both pages use semantic HTML and the same stylesheet.
 
 The published version of my portfolio, served by GitHub Pages. Source and development history live in [sai-hitesh-portfolio](https://github.com/saihitesh-14/sai-hitesh-portfolio); copy changes from there into this repository's root to publish them.
 
@@ -8,7 +8,7 @@ The published version of my portfolio, served by GitHub Pages. Source and develo
 
 `.github/workflows/static.yml` deploys the repository root to GitHub Pages on every push to `main`. Pages must use **GitHub Actions** as its source (Settings → Pages → Build and deployment).
 
-`sai_hitesh_portfolio.html` redirects to the homepage, so links to the previous single-page portfolio keep working.
+`sai_hitesh_portfolio.html` redirects to the homepage, so links to the previous single-page portfolio keep working. `case-studies.html` redirects to `work-experience.html` for the same reason.
 
 ## Run locally
 
